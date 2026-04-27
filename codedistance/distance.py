@@ -13,7 +13,7 @@ import ortools
 import ortools.linear_solver
 import ortools.linear_solver.pywraplp
 import scipy
-import tesseract_decoder as ts
+# import tesseract_decoder as ts
 
 ## MW Library Files
 from .common import *
