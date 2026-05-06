@@ -1,6 +1,6 @@
+import subprocess
 from .common import *
 from .NHow import *
-from .distance import *
 from .complex_utils import *
 
 def CSS2Dict(Hx,Hz,name="",d=0):

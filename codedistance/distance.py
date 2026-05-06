@@ -18,7 +18,7 @@ import scipy
 ## MW Library Files
 from .common import *
 from .NHow import *
-from .code_library import *
+from .code_library import CSSSXLX2S, getLogicalPaulis, Stab2Tableau, CSSCode, CSSLXLZ
 
 #########################################################
 ## Main Distance-Finding Functions
